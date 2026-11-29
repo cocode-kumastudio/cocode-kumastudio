@@ -1,0 +1,34 @@
+# 贡献蛇动画生成工作流
+# 每天 0 点(UTC)自动生成蛇动画 SVG, 输出到 profile-snake 分支
+# README 中引用的地址:
+# https://raw.githubusercontent.com/cocode-kumastudio/cocode-kumastudio/profile-snake/github-contributions.svg
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate snake animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: cocode-kumastudio
+          outputs: |
+            dist/github-contributions.svg?color=#00e5ff
+            dist/github-contributions-dark.svg?palette=github-dark
+
+      - name: Push to profile-snake branch
+        uses: crazy-max/ghaction-github-pages@v3.1
+        with:
+          target_branch: profile-snake
+          build_dir: dist
+          fqdn: ""
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
