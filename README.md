@@ -12,10 +12,6 @@
 
 <br/>
 
-<!-- ====== 勋章 ====== -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=cocode-kumastudio&theme=gruvbox&no-frame=true&column=7" alt="GitHub Trophies"/>
-</p>
 
 <!-- ====== 小徽章条 ====== -->
 <p align="center">
