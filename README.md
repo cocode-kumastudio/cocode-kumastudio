@@ -12,7 +12,17 @@
 
 <br/>
 
-
+<!-- ====== 技能徽章：C++ / 蟒蛇 Python / 网站运维 ====== -->
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-6DB33F?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
+  <img src="https://img.shields.io/badge/SSL%20Ops-1e88e5?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="SSL Ops"/>
+  <img src="https://img.shields.io/badge/Uptime%20Monitor-ff5722?style=for-the-badge&logo=prometheus&logoColor=white" alt="Uptime Monitor"/>
+</p>
 <!-- ====== 小徽章条 ====== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=cocode-kumastudio&color=1e88e5&style=flat-square&label=VIEWS" alt="Profile Views"/>
